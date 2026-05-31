@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "io.github.nankill.mcmod",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "DeathMessageMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "mcmod",
+  "version": "${version}",
+  "name": "MC Mod",
+  "description": "Discord webhook presence notifications for Fabric 1.21.11.",
+  "authors": ["nankill"],
+  "contact": {},
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "mixins": [
+    "mc-mod.mixins.json"
+  ],
+  "entrypoints": {
+    "client": [
+      "io.github.nankill.mcmod.McModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "suggests": {
+    "fabric-api": "*"
+  }
+}

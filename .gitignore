@@ -1,0 +1,7 @@
+.gradle/
+build/
+out/
+run/
+.local-tools/
+jdk21/
+**/.DS_Store
